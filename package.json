@@ -1,0 +1,19 @@
+{
+  "name": "social-posting-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Post and schedule to YouTube, Facebook, Instagram, X and TikTok from the command line. macOS and Windows.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "doctor": "node bin/doctor.mjs",
+    "doctor:online": "node bin/doctor.mjs --online",
+    "queue": "node bin/queue.mjs list",
+    "scheduler": "node bin/scheduler.mjs",
+    "test": "node --test test/kit.test.mjs",
+    "check-syntax": "node test/check-syntax.mjs",
+    "release-check": "node scripts/release-check.mjs",
+    "hooks": "node scripts/install-hooks.mjs"
+  },
+  "license": "MIT"
+}

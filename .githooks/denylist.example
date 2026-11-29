@@ -1,0 +1,13 @@
+# denylist.example - copy to .githooks/denylist.local (gitignored) and fill in your real terms.
+#
+# One case-insensitive JavaScript regular expression per line. Lines starting with # are comments.
+# The commit gate and the release check refuse any line that matches. Put in everything that
+# must never appear in this repo: your brand and channel names, page, channel and app ids,
+# handles, people's names, client names, your own domains and emails, and the first characters
+# of your real API keys (so a pasted key is caught).
+#
+# NEVER commit the real list: the list of things you are hiding is itself a secret.
+my-brand-name
+my-channel-handle
+123456789012345
+mydomain\.example

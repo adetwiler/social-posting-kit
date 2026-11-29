@@ -1,0 +1,15 @@
+# your keys: NEVER commit
+.env
+.env.*
+!.env.example
+# your settings (may hold private banned words)
+config.json
+# queue, logs, upload history
+data/
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+
+# private leak denylist: NEVER commit
+.githooks/denylist.local

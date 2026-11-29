@@ -1,0 +1,4 @@
+#!/bin/sh
+# pre-commit: the leak gate. Git for Windows runs this with its own sh, so it works there too.
+# Install once with: node scripts/install-hooks.mjs   (sets core.hooksPath to .githooks)
+exec node "$(git rev-parse --show-toplevel)/scripts/leak-gate.mjs"

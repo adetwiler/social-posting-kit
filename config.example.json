@@ -1,0 +1,25 @@
+{
+  "timeZone": "America/New_York",
+  "youtube": {
+    "require4k": false,
+    "defaultPrivacy": "unlisted",
+    "defaultCategory": "22",
+    "refuseTitleInDescription": true
+  },
+  "lint": {
+    "banDashes": true,
+    "bannedWords": [],
+    "emoji": "off"
+  },
+  "links": {
+    "rewrites": []
+  },
+  "scheduler": {
+    "minGapMinutes": 15,
+    "maxAttempts": 3,
+    "maxLateHours": 0
+  },
+  "instagram": {
+    "maxReelBytes": 300000000
+  }
+}

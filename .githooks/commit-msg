@@ -1,0 +1,3 @@
+#!/bin/sh
+# commit-msg: the commit message is published with the commit, so the leak gate reads it too.
+exec node "$(git rev-parse --show-toplevel)/scripts/leak-gate.mjs" --message "$1"
